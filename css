@@ -1,0 +1,455 @@
+ @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+    --ink: black;
+    --muted: dimgray;
+    --plum: rebeccapurple;
+    --plum-dark: indigo;
+    --lavender: lavender;
+    --lavender-light: ghostwhite;
+    --rose: thistle;
+    --cream: floralwhite;
+    --white: white;
+    --shadow: 0 14px 38px lightgray;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-padding-top: 95px;
+}
+
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.7;
+}
+
+header {
+    width: 100%;
+    padding: 17px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 22px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: floralwhite;
+    box-shadow: 0 4px 22px gainsboro;
+}
+
+.logo {
+    color: black;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px 19px;
+}
+
+nav a {
+    color: black;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+nav a:hover {
+    color: var(--plum);
+}
+
+.home {
+    min-height: 690px;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 65px;
+    background: linear-gradient(125deg, lavender 0%, ghostwhite 54%, mistyrose 100%);
+}
+
+.home-content {
+    width: 56%;
+    max-width: 650px;
+}
+
+.welcome,
+.eyebrow {
+    color: var(--plum);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.welcome {
+    margin-bottom: 20px;
+}
+
+.home h1 {
+    color: black;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 14px;
+}
+
+.home h1 span,
+.section-title span {
+    color: black;
+}
+
+.home h3 {
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.home-content > p:not(.welcome) {
+    max-width: 570px;
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    border-radius: 30px;
+    background: var(--plum);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 8px 20px thistle;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.btn:hover {
+    background: var(--plum-dark);
+    transform: translateY(-3px);
+}
+
+.home-image {
+    width: 40%;
+    max-width: 430px;
+    text-align: center;
+}
+
+.home-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+    border: 9px solid white;
+    border-radius: 48% 48% 18% 18%;
+    box-shadow: var(--shadow);
+}
+
+.section {
+    padding: 88px 9%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.eyebrow {
+    margin-bottom: 8px;
+    font-size: 11px;
+}
+
+.section-title {
+    color: black;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 36px;
+    line-height: 1.25;
+}
+
+.about {
+    text-align: center;
+    background: var(--lavender);
+}
+
+.about-text {
+    max-width: 850px;
+    margin: 0 auto;
+    color: dimgray;
+    font-size: 16px;
+}
+
+.education {
+    background: var(--cream);
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.card,
+.goal-card {
+    width: 285px;
+    padding: 30px 25px;
+    border: 1px solid thistle;
+    border-radius: 18px;
+    background: var(--white);
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover,
+.goal-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 42px silver;
+}
+
+.card-number {
+    width: 42px;
+    height: 42px;
+    margin: 0 auto 16px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--lavender);
+    color: var(--plum);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.card h3,
+.goal-card h3,
+.interest-card h3 {
+    color: black;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card p,
+.goal-card p,
+.interest-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.interests {
+    background: var(--lavender-light);
+}
+
+.interest-card {
+    width: 215px;
+    min-height: 190px;
+    padding: 25px 20px;
+    border: 1px solid thistle;
+    border-radius: 18px;
+    background: var(--white);
+    text-align: center;
+    box-shadow: 0 8px 24px gainsboro;
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.interest-card:hover {
+    background: lavender;
+    transform: translateY(-6px);
+}
+
+.interest-icon {
+    display: inline-grid;
+    width: 42px;
+    height: 42px;
+    margin-bottom: 12px;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--lavender);
+    color: var(--plum);
+    font-size: 21px;
+}
+
+.interest-card h3 {
+    font-size: 18px;
+}
+
+.learning {
+    background: seashell;
+    text-align: center;
+}
+
+.learning > p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.learning-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 30px;
+}
+
+.learning-list span {
+    padding: 10px 21px;
+    border: 1px solid thistle;
+    border-radius: 25px;
+    background: var(--white);
+    color: var(--plum);
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 4px 14px gainsboro;
+}
+
+.goals {
+    background: var(--lavender);
+}
+
+.goal-card {
+    background: var(--white);
+}
+
+.goal-card h3 {
+    font-size: 20px;
+}
+
+.contact {
+    background: var(--lavender-light);
+    text-align: center;
+}
+
+.contact p {
+    margin-bottom: 10px;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.contact a {
+    color: var(--plum);
+    font-weight: 700;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact a:hover {
+    color: var(--plum-dark);
+    text-decoration: underline;
+}
+
+footer {
+    padding: 24px 15px;
+    background: rebeccapurple;
+    color: white;
+    text-align: center;
+    font-size: 13px;
+}
+
+footer p + p {
+    margin-top: 4px;
+    color: lavender;
+}
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        padding: 15px 5%;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 9px 15px;
+    }
+
+    .home {
+        min-height: auto;
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+        gap: 40px;
+    }
+
+    .home-content,
+    .home-image {
+        width: 100%;
+    }
+
+    .home-content > p:not(.welcome) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .home-image img {
+        max-width: 340px;
+        height: 370px;
+    }
+}
+
+@media (max-width: 520px) {
+    html {
+        scroll-padding-top: 130px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 8px 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .home {
+        padding: 52px 6%;
+    }
+
+    .home h1 {
+        font-size: 36px;
+    }
+
+    .home h3 {
+        font-size: 17px;
+    }
+
+    .home-image img {
+        height: 330px;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .card,
+    .goal-card,
+    .interest-card {
+        width: 100%;
+        max-width: 360px;
+    }
+}
